@@ -1,0 +1,6 @@
+{
+  "name": "AI Interview Coach",
+  "description": "Your personal AI-powered interview preparation partner with guided Learning Mode and realistic Strict Interview Mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
